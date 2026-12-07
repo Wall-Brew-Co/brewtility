@@ -12,7 +12,7 @@ This repository follows the guidelines and standards of the [Wall Brew Open Sour
 ## Installation
 
 A deployed copy of the most recent version of [brewtility can be found on clojars.](https://clojars.org/com.wallbrew/brewtility)
-To use it, add the following as a dependency in your project.clj file:
+To use it, add the following as a dependency in your `project.clj` file:
 
 [![Clojars Project](https://clojars.org/com.wallbrew/brewtility/latest-version.svg)](com.wallbrew/brewtility)
 
